@@ -141,8 +141,8 @@ const allProjects: PortfolioProject[] = [
       "S3-compatible storage",
       "GitHub Actions",
     ],
-    externalUrl: "https://managedcohq.com/app/register",
-    externalLabel: "Open ManagedCo registration",
+    // externalUrl: "https://managedcohq.com/app/register",
+    // externalLabel: "Open ManagedCo registration",
     seoDescription:
       "How Justice Abutu designed, built and operates ManagedCo, a multi-tenant platform for small-business orders, inventory, customers and storefronts.",
   },
