@@ -37,7 +37,7 @@ useSeoMeta({
   ogDescription: project.seoDescription,
   ogImage: socialImage,
   ogType: "article",
-  twitterCard: "summary_large_image",
+  twitterCard: "summary",
 });
 
 useHead({
@@ -72,13 +72,8 @@ useHead({
                 <strong>{{ project.previewLabel || "My contribution" }}</strong>
                 <p>{{ project.previewHighlight }}</p>
               </div>
-              <a
-                v-if="project.externalUrl"
-                class="external-link"
-                :href="project.externalUrl"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a v-if="project.externalUrl" class="external-link" :href="project.externalUrl" target="_blank"
+                rel="noopener noreferrer">
                 {{ project.externalLabel }} <span>(external link)</span>
               </a>
             </div>
@@ -119,11 +114,7 @@ useHead({
             <section aria-labelledby="contribution-title">
               <h2 id="contribution-title">My contribution</h2>
               <template v-if="project.contributionGroups">
-                <div
-                  v-for="group in project.contributionGroups"
-                  :key="group.name"
-                  class="contribution-group"
-                >
+                <div v-for="group in project.contributionGroups" :key="group.name" class="contribution-group">
                   <h3>{{ group.name }}</h3>
                   <ul>
                     <li v-for="contribution in group.items" :key="contribution">
@@ -161,7 +152,9 @@ useHead({
             </section>
 
             <section aria-labelledby="decisions-title">
-              <h2 id="decisions-title">{{ project.workflowSteps ? "Important system decisions" : "Decisions and trade-offs" }}</h2>
+              <h2 id="decisions-title">{{ project.workflowSteps ? `Important system decisions` : `Decisions and trade -
+                offs` }}
+              </h2>
               <ul>
                 <li v-for="decision in project.decisions" :key="decision">
                   {{ decision }}
@@ -173,7 +166,9 @@ useHead({
               <h2 id="result-title">{{ project.resultTitle }}</h2>
               <p class="result-lead">{{ project.previewHighlight }}</p>
               <p>{{ project.result }}</p>
-              <p v-if="project.laterStatus" class="later-status"><strong>Later project status.</strong> {{ project.laterStatus }}</p>
+              <p v-if="project.laterStatus" class="later-status"><strong>Later project status.</strong> {{
+                project.laterStatus }}
+              </p>
             </section>
 
             <section v-if="project.lessons" aria-labelledby="lessons-title">
@@ -198,9 +193,10 @@ useHead({
 
       <section class="case-contact" aria-labelledby="case-contact-title">
         <div>
-          <h2 id="case-contact-title">Building a workflow-heavy production system?</h2>
+          <h2 id="case-contact-title">Have a Laravel product that needs finishing?</h2>
           <p>
-            I am open to remote senior backend, full-stack and product-engineering roles.
+            I am available for contract Laravel work, including payments, escrow and
+            identity verification.
           </p>
         </div>
         <nav class="contact-links" aria-label="Contact and profile links">
@@ -405,7 +401,7 @@ h1 {
   padding-bottom: 48px;
 }
 
-.case-content section + section {
+.case-content section+section {
   padding-top: 48px;
   border-top: 1px solid #d7dce3;
 }
@@ -438,11 +434,11 @@ h1 {
   line-height: 1.35;
 }
 
-.case-content h2 + h3 {
+.case-content h2+h3 {
   margin-top: 0;
 }
 
-.case-content h3 + p {
+.case-content h3+p {
   margin-bottom: 22px;
 }
 
@@ -507,7 +503,7 @@ h1 {
   padding-left: 1.25rem;
 }
 
-.contribution-group + .contribution-group {
+.contribution-group+.contribution-group {
   margin-top: 30px;
 }
 
@@ -561,7 +557,7 @@ h1 {
   font-size: 1.22rem;
 }
 
-.case-content li + li {
+.case-content li+li {
   margin-top: 12px;
 }
 
@@ -576,7 +572,7 @@ h1 {
   background: #e9eef5;
 }
 
-.case-contact > div {
+.case-contact>div {
   max-width: 680px;
 }
 

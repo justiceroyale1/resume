@@ -1,13 +1,16 @@
 <script setup lang="ts">
+import { portfolioSiteUrl } from "../composables/usePortfolioContent";
+
 useSeoMeta({
-  title: "Justice Abutu - Senior Software Engineer",
-  ogTitle: "Justice Abutu - Senior Software Engineer",
+  title: "Justice Abutu | Senior Laravel Engineer | Résumé",
+  ogTitle: "Justice Abutu | Senior Laravel Engineer | Résumé",
   description:
-    "Justice Abutu is a senior software engineer with experience building enterprise web applications with PHP, Laravel, TypeScript, Node.js, Vue, and React.",
+    "Résumé of Justice Abutu, a senior Laravel engineer with seven years of experience in payments, escrow and identity verification. Based in Abuja, Nigeria.",
   ogDescription:
-    "Justice Abutu is a senior software engineer with experience building enterprise web applications with PHP, Laravel, TypeScript, Node.js, Vue, and React.",
-  ogImage: "images/headshot.jpg",
-  twitterCard: "summary_large_image",
+    "Résumé of Justice Abutu, a senior Laravel engineer with seven years of experience in payments, escrow and identity verification. Based in Abuja, Nigeria.",
+  ogImage: `${portfolioSiteUrl}/images/headshot.jpg`,
+  ogType: "website",
+  twitterCard: "summary",
 });
 </script>
 <template>

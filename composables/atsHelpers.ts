@@ -1,20 +1,23 @@
 const summary =
-    'Senior software engineer with experience building, maintaining, and optimizing enterprise web applications. Hands-on experience designing REST APIs, improving database performance, implementing background jobs, and building payment, verification, and complex operational workflows. Comfortable owning features from technical design through production support and collaborating remotely across the globe, having previously worked with distributed teams in Nigeria, Kenya, the United Kingdom, and the United States.'
+    'Senior Laravel engineer with seven years of experience. I finish stalled products and keep them running, with a focus on payments, escrow and identity verification. I have integrated Paystack, Flutterwave and M-Pesa for platforms in Nigeria and Kenya, and worked remotely with teams in the UK and US.'
 
 const phoneNumber = '+234 813 054 6010'
 const phoneHref = '+2348130546010'
 const address = 'Abuja, Nigeria'
-const availability = 'Open to all contract types'
+const availability = 'Available for contract Laravel work'
 const email = 'justiceroyale1@gmail.com'
 const position = 'Senior Software Engineer'
 const name = 'Justice Abutu'
 const linkedinUrl = 'https://www.linkedin.com/in/justice-abutu-royale/'
 const githubUrl = 'https://github.com/justiceroyale1'
-const managedCoUrl = 'https://managedcohq.com/'
 const resumeUrl = 'https://justiceroyale1.github.io/resume/'
 const portfolioUrl = 'https://justiceroyale1.github.io/resume/portfolio'
 
 const skillCategories = [
+    {
+        name: 'Payments and Reliability',
+        skills: ['Paystack', 'Flutterwave', 'M-Pesa', 'Escrow', 'KYC', 'Webhooks', 'Queues', 'Automated Testing'],
+    },
     {
         name: 'Backend',
         skills: ['PHP', 'Laravel', 'Node.js', 'TypeScript', 'JavaScript', 'Adonis.js'],
@@ -59,6 +62,20 @@ const certificationList = [
 
 const experienceList = [
     {
+        position: 'Creator',
+        employmentType: 'Open Source',
+        company: 'Laravel Webhook Shield',
+        location: 'Abuja, Nigeria',
+        website: 'https://github.com/justiceroyale1/laravel-webhook-shield',
+        duration: 'December 2026 – Present',
+        current: true,
+        description: 'Open-source Laravel package that receives, verifies and processes webhooks reliably.',
+        tasks: [
+            'Built a self-hosted package that verifies, deduplicates, and processes webhooks in the background.',
+            'Added automatic retries and an event-replay dashboard, with built-in support for Stripe, GitHub, and Shopify.',
+        ],
+    },
+    {
         position: 'Senior Full-Stack Engineer',
         company: 'Coamana',
         location: 'Abuja, Nigeria & Nairobi, Kenya',
@@ -67,12 +84,12 @@ const experienceList = [
         current: false,
         description: 'Worked on AmanaMarket, a multi-country platform providing market traders with commerce, finance, verification, payment, logistics, and market-management tools.',
         tasks: [
-            'Improved finance and order-processing performance and built reporting, transaction-filtering, and trend-analysis APIs, contributing to a reported 40% reduction in order-processing time.',
+            'Improved finance and order-processing performance and built reporting, transaction-filtering, and trend-analysis APIs, helping the call-center team process orders and match suppliers faster.',
             // 'Delivered repayment, dispute, commission, credit-limit, audit-log, and transaction-statistics workflows with permissions, validation, transactions, and backend tests. This cut down administrative tasks and processing time in half.',
-            'Built verification and KYC workflows for wholesalers, suppliers, retailers, market leaders, and enterprise users across country-specific identity requirements rasing complaince for new users from 33% to 100%.',
-            'Expanded payment and commerce capabilities across Nigeria and Kenya through M-Pesa, Paystack, VBank, wallets, pay-on-delivery, and inter-market trading. This doubled the channels for revenue on the platform.',
-            'Created reusable Vue 3 and shadcn-vue components for dashboards, forms, modals, comboboxes, tooltips, and market switching halving the development time for UI components.',
-            'Improved reliability through query logging, authorization safeguards, refactoring, CI stabilisation, and a parallel-test script that cut suite time by 68% on Apple Silicon and 83.3% on Intel machines.',
+            'Built verification and KYC workflows for wholesalers, suppliers, retailers, market leaders, and enterprise users across country-specific identity requirements.',
+            'Expanded payment and commerce capabilities across Nigeria and Kenya through M-Pesa, Paystack, VBank, wallets, pay-on-delivery, and inter-market trading, opening new revenue channels for the platform.',
+            'Created reusable Vue 3 and shadcn-vue components for dashboards, forms, modals, comboboxes, tooltips, and market switching, so new screens could be built from shared parts.',
+            'Improved reliability through query logging, authorization safeguards, refactoring, CI stabilization, and a parallel-test script that cut suite time by 68% on Apple Silicon and 83.3% on Intel machines.',
         ],
     },
     {
@@ -85,23 +102,23 @@ const experienceList = [
         current: false,
         description: 'Contributed remotely to invoicing, scheduling, budgeting, payment, and communications workflows for a United States housing-operations platform.',
         tasks: [
-            'Redesigned and optimised invoicing workflows, reducing processing errors by a reported 35%.',
-            'Fixed issues in an automated scheduling system, improving resource allocation by a reported 50%.',
-            'Built a budgeting module with real-time reporting and integrated third-party payment and email-campaign services while working with distributed teams and in-house frameworks.',
+            'Redesigned and optimized invoicing workflows to reduce processing errors.',
+            'Fixed issues in an automated scheduling system to improve resource allocation.',
+            'Built a budgeting module with real-time reporting and integrated payment and email-campaign services.',
         ],
     },
     {
         position: 'Full-Stack Developer',
         company: 'XRadar360',
-        location: 'Leicester, United Kingdom',
+        location: 'United Kingdom',
         website: '',
         duration: 'January 2021 – September 2023',
         current: false,
-        description: 'Took over a stalled legacy codebase. Built it into a full-fledged construction platform.',
+        description: 'Joined to build the MVP backend for a stalled legacy project, then became responsible for the entire platform and saw it to completion.',
         tasks: [
-            'Took over a legacy project that had stalled for a year. Optimized the backend and removed redundant code which led to a completion of the MVP in 6 months.',
-            'Developed expert onboarding, verification, notifications, competitive bidding, quotations, contract awards, and negotiation workflows. This reduced the time to verification from over 2 months to about a week.',
-            'Implemented multi-currency escrow that held funds until work was completed, inspected, and approved. This saved users about 80% in sunken construction costs.',
+            'Joined a project stalled for a year to build the MVP backend. Optimized it, removed redundant code, completed the MVP in 6 months, then became responsible for the entire platform and saw it to completion.',
+            'Developed expert onboarding, verification, notifications, competitive bidding, quotations, and contract awards.',
+            'Implemented multi-currency escrow that released funds only after work was inspected and approved.',
             'Built progress reporting with geo-tagged media plus complaint, dispute, and reconciliation workflows, so users saved on transportation costs by monitoring their projects remotely.',
         ],
     },
@@ -112,10 +129,10 @@ const experienceList = [
         website: 'https://schoolshell.com/',
         duration: 'April 2019 – August 2020',
         current: false,
-        description: 'Built an enterprise management information system for a government agency. Also contrubuted to the flagship product (SchoolShell).',
+        description: 'Built an enterprise management information system for a government agency. Also contributed to the flagship product (SchoolShell).',
         tasks: [
             'Built an enterprise management information system for the Federal Judicial Service Commission. Cut operational overhead from several days to 3 minutes.',
-            'Developed student-admission, document-verification, and automated report-card functionality for education-management products. This led to a minimum time and cost savings of 30% for the schools and parents.',
+            'Developed student-admission, document-verification, and automated report-card functionality for education-management products.',
         ],
     },
 ]
@@ -137,7 +154,6 @@ export const useAtsHelpers = () => {
         experienceList,
         linkedinUrl,
         githubUrl,
-        managedCoUrl,
         resumeUrl,
         portfolioUrl
     }

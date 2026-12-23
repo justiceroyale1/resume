@@ -51,6 +51,8 @@ export interface AdditionalExperience {
   dates: string;
   description: string;
   highlights: string[];
+  url?: string;
+  urlLabel?: string;
 }
 
 export const portfolioSiteUrl = "https://justiceroyale1.github.io/resume";
@@ -65,8 +67,8 @@ export const portfolioCaseStudyRoutes = [
 
 const proofPoints = [
   "Seven years building production web platforms",
-  "AmanaMarket: 68% less full-suite test time on Apple Silicon",
-  "Backend, frontend, testing and deployment ownership",
+  "XRadar360: from a stalled project to a completed platform",
+  "Paystack, Flutterwave and M-Pesa integrations",
   "Remote collaboration across Nigeria, Kenya, the UK and the US",
 ];
 
@@ -116,7 +118,7 @@ const allProjects: PortfolioProject[] = [
       "Built an automated delivery pipeline with GitHub Actions.",
     ],
     engineeringChallenge:
-      "Some of the most valuable work has been diagnosing behaviour that crossed application, infrastructure and browser boundaries. Production issues included session-cookie collisions between staging and production, worker configuration, Redis latency, DNS records, missing runtime configuration and cross-origin requests.",
+      "Some of the most valuable work has been diagnosing behavior that crossed application, infrastructure and browser boundaries. Production issues included session-cookie collisions between staging and production, worker configuration, Redis latency, DNS records, missing runtime configuration and cross-origin requests.",
     decisions: [
       "Use one multi-tenant product rather than separate deployments for each business, with authorization and data isolation enforced throughout the application.",
       "Run web and queue workloads as separate services so background work can be operated and diagnosed independently.",
@@ -144,7 +146,7 @@ const allProjects: PortfolioProject[] = [
     // externalUrl: "https://managedcohq.com/app/register",
     // externalLabel: "Open ManagedCo registration",
     seoDescription:
-      "How Justice Abutu designed, built and operates ManagedCo, a multi-tenant platform for small-business orders, inventory, customers and storefronts.",
+      "How Justice Abutu designed and built ManagedCo, a multi-tenant platform for small-business orders, inventory, customers and storefronts.",
   },
   {
     slug: "amanamarket",
@@ -159,17 +161,17 @@ const allProjects: PortfolioProject[] = [
     previewHighlight:
       "Connected role-specific verification, retailer credit and local-language assisted transactions.",
     operatingSituation:
-      "Amana Market brought retailers, suppliers, market agents, market leaders, logistics providers and enterprise users into one commerce environment. Each group had different verification requirements and responsibilities, while some users needed a person to help them complete the digital steps.",
+      "AmanaMarket brought retailers, suppliers, market agents, market leaders, logistics providers and enterprise users into one commerce environment. Each group had different verification requirements and responsibilities, while some users needed a person to help them complete the digital steps.",
     operatingConstraints: [
       "Verification requirements differed by role and could include identity, address, face, document and shop checks.",
       "A retailer’s verification level affected how much credit they could use to purchase produce.",
       "Repayment terms varied by transaction type and had to remain visible to the people following up.",
-      "The workflow had to support people who preferred to transact through a call-centre agent in their local language.",
+      "The workflow had to support people who preferred to transact through a call-center agent in their local language.",
     ],
     workflowSteps: [
       { title: "Role-specific verification", description: "I implemented verification flows for retailers, suppliers, market agents, market leaders, logistics providers and enterprise users. The evidence requested changed with the role, rather than forcing every participant through one generic process." },
       { title: "Credit linked to verification", description: "For retailers, verification fed into the credit-allocation process. Approved credit could be used to buy produce, with repayment due within 14 days of delivery and interest determined by whether the order was inter-market, intra-market or pay on delivery." },
-      { title: "Assisted transactions", description: "I worked on call-centre workflows that allowed authorised agents to transact for users, coordinate delivery, follow up on repayments and keep stock records current. Users who were comfortable with the application could still complete those actions themselves." },
+      { title: "Assisted transactions", description: "I worked on call-center workflows that allowed authorized agents to transact for users, coordinate delivery, follow up on repayments and keep stock records current. Users who were comfortable with the application could still complete those actions themselves." },
       { title: "Market administration", description: "I also contributed to market-membership tools through which market leaders could verify members and track membership fees and other charges." },
     ],
     artifact: {
@@ -187,13 +189,13 @@ const allProjects: PortfolioProject[] = [
     contributions: [
       "Role-specific KYC and compliance workflows",
       "Retailer credit allocation",
-      "Call-centre assisted transactions",
+      "Call-center assisted transactions",
       "Repayment and delivery coordination",
       "Stock-record updates",
       "Market membership and fee tools",
     ],
     additionalWork: [
-      "Built reporting and transaction-filtering APIs, improved finance and order performance, and integrated M-Pesa, Paystack and VBank.",
+      "Built reporting and transaction-filtering APIs, improved finance and order-processing performance to help the call-center team process orders and match suppliers faster, and integrated M-Pesa, Paystack and VBank.",
       "Created reusable Vue 3 and shadcn-vue components, strengthened authorization safeguards and automated tests, and cut full-suite test time by 68% on Apple Silicon and 83.3% on Intel-based machines.",
     ],
     engineeringChallenge:
@@ -265,7 +267,7 @@ const allProjects: PortfolioProject[] = [
       items: [
         { label: "Receive", detail: "Separate receipt and batch prices" },
         { label: "Request", detail: "Department asks for stock" },
-        { label: "Approve", detail: "Store director authorises issue" },
+        { label: "Approve", detail: "Store director authorizes issue" },
         { label: "Report", detail: "Books include allocations and disposals" },
       ],
     },
@@ -283,7 +285,7 @@ const allProjects: PortfolioProject[] = [
       "Preserve purchase price at receipt-batch level instead of assigning one current price to every remaining unit of a product.",
       "Make department requests and director approvals part of the inventory record rather than a separate paper process.",
       "Record asset disposal and recovered value alongside purchase and allocation history.",
-      "Use a dedicated intranet deployment to meet the organisation’s security and connectivity constraints.",
+      "Use a dedicated intranet deployment to meet the organization’s security and connectivity constraints.",
     ],
     resultTitle: "Result",
     result:
@@ -299,31 +301,31 @@ const allProjects: PortfolioProject[] = [
     role: "Senior Full-Stack Developer",
     dates: "August 2024 to November 2025",
     summary:
-      "KadMap was designed to let organisations operate infrastructure on-premise while retaining cloud-style administration in environments without continuous central connectivity.",
+      "KadMap was designed to let organizations operate infrastructure on-premise while retaining cloud-style administration in environments without continuous central connectivity.",
     problem:
-      "Users and devices needed secure access to organisations, workspaces and resources even when a local KadMap Data Machine could not continuously depend on central services.",
+      "Users and devices needed secure access to organizations, workspaces and resources even when a local KadMap Data Machine could not continuously depend on central services.",
     previewHighlight:
-      "Built the Authentication and Directory services for users, devices, organisations, workspaces and resources.",
+      "Built the Authentication and Directory services for users, devices, organizations, workspaces and resources.",
     artifact: {
       layout: "sequence",
       title: "Selected device authentication flow",
       description: "The authentication path described in my implementation work.",
       items: [
         { label: "Configure", detail: "Administrator-generated authentication configuration" },
-        { label: "Request", detail: "Device identity and organisational context" },
+        { label: "Request", detail: "Device identity and organizational context" },
         { label: "Issue token", detail: "Workspace, resource and permission data" },
       ],
     },
     contributions: [
-      "Built the Authentication and Directory services responsible for user identity and access to organisations, workspaces and resources.",
-      "Implemented a flow in which a device received administrator-generated authentication configuration before requesting a token with its identity, organisation, workspace, resource and permission data.",
-      "Worked on the communication between local KadMap Data Machines and central services during activation, restoration and organisational-data operations.",
-      "Built KadMap Connect features for setup-code and QR-code validation, subscriptions, add-ons, instalment payments and support tickets.",
+      "Built the Authentication and Directory services responsible for user identity and access to organizations, workspaces and resources.",
+      "Implemented a flow in which a device received administrator-generated authentication configuration before requesting a token with its identity, organization, workspace, resource and permission data.",
+      "Worked on the communication between local KadMap Data Machines and central services during activation, restoration and organizational-data operations.",
+      "Built KadMap Connect features for setup-code and QR-code validation, subscriptions, add-ons, installment payments and support tickets.",
     ],
     engineeringChallenge:
       "The authentication model had to support distributed local infrastructure while preserving a trustworthy relationship with central identity, directory, licensing and registry services.",
     decisions: [
-      "Used administrator-generated configuration to establish device and organisational context before token issuance.",
+      "Used administrator-generated configuration to establish device and organizational context before token issuance.",
       "Kept direct ownership boundaries clear: my implementation covered Authentication, Directory and KadMap Connect rather than claiming the entire platform.",
       "Used Encore for central services to accelerate delivery and obtain microservice structure, accepting greater dependence on Encore's conventions and technical decisions.",
     ],
@@ -350,7 +352,7 @@ const allProjects: PortfolioProject[] = [
     role: "Full-Stack Developer",
     dates: "January 2021 to September 2023",
     summary:
-      "XRadar360 helped people manage construction work in Nigeria remotely, with traceable agreements, payments, progress evidence, complaints and disputes.",
+      "I joined XRadar360 after the project had stalled for a year and saw it through to completion. It helped people manage construction work in Nigeria remotely, with traceable agreements, payments, progress evidence, complaints and disputes.",
     problem:
       "Project owners, especially those managing construction from abroad, needed better evidence of who they were hiring, what had been completed on site and whether a funded task was ready for payment.",
     previewHighlight:
@@ -364,7 +366,7 @@ const allProjects: PortfolioProject[] = [
       "Disagreements required explicit response windows and a final arbitration path.",
     ],
     workflowSteps: [
-      { title: "Verify the expert", description: "I built identity and address checks for experts registering as individuals or organisations. Experts could also describe previous projects and attach photographs so prospective clients had more than a verbal claim to assess." },
+      { title: "Verify the expert", description: "I built identity and address checks for experts registering as individuals or organizations. Experts could also describe previous projects and attach photographs so prospective clients had more than a verbal claim to assess." },
       { title: "Define and fund the work", description: "Owners could place a project on Google Maps, divide it into separate tasks and define each task’s conditions, start time, deadline and recurrence. Experts submitted bids, and the accepted quote was paid into escrow before work began." },
       { title: "Review progress evidence", description: "Depending on the task, experts submitted daily or weekly updates with photographs and video. I added geotagging so an image’s recorded location could be checked against the project site and compared with earlier reports." },
       { title: "Resolve disputes", description: "I also built the dispute process. Either party could raise a dispute; the other had one business week to respond. Unresolved cases moved to a platform arbitrator who heard both sides before making the final decision." },
@@ -389,7 +391,7 @@ const allProjects: PortfolioProject[] = [
       "Dispute and arbitration workflow",
     ],
     additionalWork: [
-      "Joined as a backend developer and later assumed responsibility for both backend and frontend development.",
+      "Joined on a contract to build the MVP backend of a project that had stalled for a year, then became responsible for the entire platform and saw it to completion.",
       "Implemented multi-currency escrow, expert notifications and financial reconciliation.",
     ],
     engineeringChallenge:
@@ -417,13 +419,35 @@ const allProjects: PortfolioProject[] = [
       "Heroku",
     ],
     seoDescription:
-      "Justice Abutu's work on XRadar360 across construction workflows, bidding, progress evidence, multi-currency escrow and dispute resolution.",
+      "How Justice Abutu took XRadar360 from a stalled project to a completed platform, across construction workflows, bidding, progress evidence, multi-currency escrow and dispute resolution.",
   },
 ];
 
-const featuredProjects = allProjects.filter((project) => project.slug !== "kadmap");
+const featuredSlugs: PortfolioSlug[] = [
+  "xradar360",
+  "amanamarket",
+  "fjsc-inventory",
+  "managedco",
+];
+
+const featuredProjects = featuredSlugs.flatMap((slug) =>
+  allProjects.filter((project) => project.slug === slug),
+);
 
 const skillGroups: PortfolioSkillGroup[] = [
+  {
+    name: "Payments and reliability",
+    skills: [
+      "Paystack, Flutterwave and M-Pesa",
+      "Escrow and identity verification (KYC)",
+      "Webhooks, queues and background jobs",
+      "Automated tests with PHPUnit and Cypress",
+      "Parallel test execution",
+      "Static analysis and code review",
+      "Performance profiling",
+      "Legacy-system refactoring",
+    ],
+  },
   {
     name: "Backend and APIs",
     skills: [
@@ -431,8 +455,7 @@ const skillGroups: PortfolioSkillGroup[] = [
       "Node.js and TypeScript",
       "REST API design",
       "Authentication and authorization",
-      "Queues and background jobs",
-      "Payments and third-party integrations",
+      "Third-party integrations",
       "Transactional workflows",
       "Validation, audit logs and error handling",
     ],
@@ -454,32 +477,32 @@ const skillGroups: PortfolioSkillGroup[] = [
     skills: [
       "MySQL, MariaDB and PostgreSQL",
       "Redis",
-      "Transactions, indexing and query optimisation",
+      "Transactions, indexing and query optimization",
       "Docker and Docker Compose",
-      "GitHub Actions",
+      "CI/CD with GitHub Actions",
       "Laravel Horizon and Supervisor",
       "Railway, Cloudflare and AWS services",
       "Production deployment and debugging",
-    ],
-  },
-  {
-    name: "Testing and quality",
-    skills: [
-      "PHPUnit unit and feature tests",
-      "Cypress end-to-end tests",
-      "Parallel test execution",
-      "Static analysis",
-      "Code review",
-      "CI/CD",
-      "Performance profiling",
-      "Legacy-system refactoring",
     ],
   },
 ];
 
 const additionalExperience: AdditionalExperience[] = [
   {
-    company: "New Avenue Homes",
+    company: "Laravel Webhook Shield",
+    role: "Creator, Open Source",
+    dates: "December 2026 to Present",
+    description:
+      "An open-source Laravel package that verifies, deduplicates and processes webhooks in the background, with automatic retries and an event-replay dashboard. Built-in support covers Stripe, GitHub and Shopify.",
+    highlights: [
+      "Verifies, deduplicates and processes webhooks in the background.",
+      "Includes automatic retries and an event-replay dashboard.",
+    ],
+    url: "https://github.com/justiceroyale1/laravel-webhook-shield",
+    urlLabel: "View Laravel Webhook Shield on GitHub",
+  },
+  {
+    company: "New Avenue",
     role: "Full-Stack Developer, Contract",
     dates: "November 2023 to February 2024",
     description:
@@ -487,7 +510,7 @@ const additionalExperience: AdditionalExperience[] = [
     highlights: [
       "Worked on invoicing, automated scheduling, budgeting and analytics.",
       "Integrated payment and email-campaign services.",
-      "Collaborated across the United States and Nigeria using the organisation's in-house frameworks and libraries.",
+      "Collaborated across the United States and Nigeria using the organization's in-house frameworks and libraries.",
     ],
   },
   // {
@@ -528,13 +551,15 @@ const workPrinciples = [
 ];
 
 const currentFocus = [
+  "Finishing stalled Laravel products",
+  "Laravel upgrades and ongoing care",
   "SaaS",
   "Fintech and payments",
   "Commerce and marketplaces",
   "Business operations",
   "Logistics",
   "Workflow-heavy enterprise products",
-  "Teams modernising a mature platform",
+  "Teams modernizing a mature platform",
 ];
 
 export const getPortfolioProject = (slug: string) =>

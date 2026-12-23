@@ -4,6 +4,7 @@ import { usePortfolioContent } from "../composables/usePortfolioContent";
 
 const {
   name,
+  position,
   email,
   address,
   availability,
@@ -36,10 +37,10 @@ const withBaseUrl = (path: string) => {
       <header class="portfolio-hero">
         <div class="hero-copy">
           <h1>{{ name }}</h1>
-          <p class="position">Senior Backend and Full-Stack Software Engineer</p>
+          <p class="position">{{ position }}</p>
           <p class="hero-statement">
-            I build reliable web platforms for businesses with complex
-            operational, financial and marketplace workflows.
+            I finish stalled Laravel products and keep them running, with a focus on
+            payments, escrow and identity verification.
           </p>
           <p class="availability">
             {{ address }} <span aria-hidden="true">·</span> {{ availability }}
@@ -55,25 +56,25 @@ const withBaseUrl = (path: string) => {
         <aside class="featured-system" aria-labelledby="featured-system-title">
           <div class="system-heading">
             <span class="system-label">Featured project</span>
-            <h2 id="featured-system-title">ManagedCo</h2>
-            <p>One system for the operational work behind a small business.</p>
+            <h2 id="featured-system-title">XRadar360</h2>
+            <p>A project that had stalled for a year, taken through to completion.</p>
           </div>
           <div class="system-map" role="img"
-            aria-label="ManagedCo system map: storefronts and business operations connect to a tenant-aware Laravel application, with MySQL data, Redis-backed workers, and S3-compatible storage.">
+            aria-label="XRadar360 system map: project owners and verified experts connect to a Laravel project and escrow platform, which handles bids and contracts, progress evidence, and escrow release.">
             <div class="system-inputs">
-              <span>Storefronts</span>
-              <span>Business operations</span>
+              <span>Project owners</span>
+              <span>Verified experts</span>
             </div>
             <div class="system-connector" aria-hidden="true"></div>
-            <div class="system-core">Tenant-aware Laravel application</div>
+            <div class="system-core">Laravel project and escrow platform</div>
             <div class="system-connector" aria-hidden="true"></div>
             <div class="system-services">
-              <span>MySQL data</span>
-              <span>Redis + workers</span>
-              <span>S3 storage</span>
+              <span>Bids + contracts</span>
+              <span>Progress evidence</span>
+              <span>Escrow release</span>
             </div>
           </div>
-          <NuxtLink class="system-link" to="/portfolio/managedco">See the ManagedCo case study</NuxtLink>
+          <NuxtLink class="system-link" to="/portfolio/xradar360">See the XRadar360 case study</NuxtLink>
         </aside>
       </header>
 
@@ -151,6 +152,10 @@ const withBaseUrl = (path: string) => {
               <p class="experience-dates">{{ experience.dates }}</p>
             </div>
             <p class="experience-description">{{ experience.description }}</p>
+            <a v-if="experience.url" class="experience-link" :href="experience.url" target="_blank"
+              rel="noopener noreferrer">
+              {{ experience.urlLabel }}
+            </a>
           </article>
         </div>
       </section>
@@ -201,16 +206,14 @@ const withBaseUrl = (path: string) => {
         <div class="contact-copy">
           <picture class="contact-portrait">
             <source :srcset="withBaseUrl('images/headshot.webp')" type="image/webp">
-            <img :src="withBaseUrl('images/headshot.jpg')"
-              :alt="`${name}, senior backend and full-stack software engineer`" width="1122" height="1402"
+            <img :src="withBaseUrl('images/headshot.jpg')" :alt="`${name}, ${position}`" width="1122" height="1402"
               loading="lazy">
           </picture>
-          <h2 id="contact-title">Ready to contribute to a serious production system</h2>
+          <h2 id="contact-title">Have a Laravel product that needs finishing?</h2>
           <p>
-            I am looking for a remote senior backend, full-stack or
-            product-engineering role. I am based in Abuja, Nigeria and can work
-            with distributed teams across African, European and North American
-            time zones.
+            I am available for contract Laravel work, from finishing a stalled product
+            to payment and identity-verification integrations. I am based in Abuja,
+            Nigeria and work remotely.
           </p>
 
         </div>
@@ -686,6 +689,12 @@ a:focus-visible {
 
 .strength-card ul {
   margin-bottom: 0;
+}
+
+.experience-link {
+  color: #174f89;
+  font-weight: 800;
+  text-underline-offset: 4px;
 }
 
 .experience-list {

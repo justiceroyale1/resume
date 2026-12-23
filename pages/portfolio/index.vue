@@ -8,15 +8,15 @@ const withBaseUrl = (path: string) => {
 };
 
 useSeoMeta({
-  title: "Justice Abutu | Senior Backend and Full-Stack Software Engineer",
-  ogTitle: "Justice Abutu | Senior Backend and Full-Stack Software Engineer",
+  title: "Justice Abutu | Laravel Engineer for Stalled Products",
+  ogTitle: "Justice Abutu | Laravel Engineer for Stalled Products",
   description:
-    "Portfolio of Justice Abutu, a senior backend and full-stack software engineer with seven years of experience building Laravel, PHP, TypeScript, Node.js, Vue and React applications.",
+    "I finish stalled Laravel products and keep them running. See my case studies in payments, escrow, identity verification and inventory systems.",
   ogDescription:
-    "Portfolio of Justice Abutu, a senior backend and full-stack software engineer with seven years of experience building Laravel, PHP, TypeScript, Node.js, Vue and React applications.",
+    "I finish stalled Laravel products and keep them running. See my case studies in payments, escrow, identity verification and inventory systems.",
   ogImage: `${portfolioSiteUrl}/images/headshot.jpg`,
   ogType: "website",
-  twitterCard: "summary_large_image",
+  twitterCard: "summary",
 });
 
 useHead({
