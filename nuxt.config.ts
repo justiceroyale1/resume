@@ -45,8 +45,6 @@ export default defineNuxtConfig({
   nitro: {
     prerender: {
       routes: [
-        '/backend',
-        '/fullstack',
         '/portfolio/managedco',
         '/portfolio/amanamarket',
         '/portfolio/fjsc-inventory',
