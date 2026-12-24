@@ -196,7 +196,7 @@ const allProjects: PortfolioProject[] = [
     ],
     additionalWork: [
       "Built reporting and transaction-filtering APIs, improved finance and order-processing performance to help the call-center team process orders and match suppliers faster, and integrated M-Pesa, Paystack and VBank.",
-      "Created reusable Vue 3 and shadcn-vue components, strengthened authorization safeguards and automated tests, and cut full-suite test time by 68% on Apple Silicon and 83.3% on Intel-based machines.",
+      "Created reusable Vue 3 and shadcn-vue components, strengthened authorization safeguards and automated tests, and cut the full test suite from over an hour to 15 minutes or less on an Intel PC, and from about 15 minutes to about 5 on an Apple Silicon Mac.",
     ],
     engineeringChallenge:
       "The application combined business-critical financial workflows with a substantial legacy surface and a hybrid frontend made up of Blade, Vue 3, older JavaScript, Bootstrap, Tailwind and newer reusable components.",

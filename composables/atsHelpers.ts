@@ -89,7 +89,7 @@ const experienceList = [
             'Built verification and KYC workflows for wholesalers, suppliers, retailers, market leaders, and enterprise users across country-specific identity requirements.',
             'Expanded payment and commerce capabilities across Nigeria and Kenya through M-Pesa, Paystack, VBank, wallets, pay-on-delivery, and inter-market trading, opening new revenue channels for the platform.',
             'Created reusable Vue 3 and shadcn-vue components for dashboards, forms, modals, comboboxes, tooltips, and market switching, so new screens could be built from shared parts.',
-            'Improved reliability through query logging, authorization safeguards, refactoring, CI stabilization, and a parallel-test script that cut suite time by 68% on Apple Silicon and 83.3% on Intel machines.',
+            'Improved reliability through query logging, authorization safeguards, refactoring, CI stabilization, and a parallel-test script that cut the full suite from over an hour to 15 minutes or less on an Intel PC.',
         ],
     },
     {
