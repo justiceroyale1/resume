@@ -244,7 +244,7 @@ const allProjects: PortfolioProject[] = [
     problem:
       "The store needed to account for inventory bought at different prices, items issued to departments, disposed assets and report totals without rebuilding the same records by hand for accounts and auditors.",
     previewHighlight:
-      "Work that previously took at least three days took no more than three minutes after the system was installed.",
+      "Reports that used to take the entire store department several days could be printed by one authorized staff member.",
     previewLabel: "Result",
     operatingSituation:
       "Knowing the quantity of an item was not enough. Separate purchases of the same product could have different unit costs, and the remaining stock had to preserve that history. Staff also needed to know which department received an item and how much was recovered when an asset was sold.",
@@ -289,7 +289,7 @@ const allProjects: PortfolioProject[] = [
     ],
     resultTitle: "Result",
     result:
-      "Before the system was installed, the processes took at least three days, with report preparation taking much of that time. Afterwards, the same work took no more than three minutes because purchases, allocations and disposals were already available to the reports.",
+      "According to a member of the commission’s staff, generating reports used to take the entire store department several days. Afterwards, one authorized staff member could log in, open the reports and click print, because purchases, allocations and disposals were already recorded.",
     technologies: ["PHP", "Laravel", "jQuery", "JavaScript", "Bootstrap CSS", "MySQL"],
     seoDescription:
       "How Justice Abutu built an intranet inventory system at FJSC with batch-cost tracking, department approvals, asset disposal records and reporting.",

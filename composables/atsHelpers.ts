@@ -131,7 +131,7 @@ const experienceList = [
         current: false,
         description: 'Built an enterprise management information system for a government agency. Also contributed to the flagship product (SchoolShell).',
         tasks: [
-            'Built an enterprise management information system for the Federal Judicial Service Commission. Cut operational overhead from several days to 3 minutes.',
+            'Built an enterprise management information system for the Federal Judicial Service Commission. Reports that took the store department several days could be printed by one authorized user.',
             'Developed student-admission, document-verification, and automated report-card functionality for education-management products.',
         ],
     },
